@@ -1,8 +1,8 @@
-# Privacy Policy – Deutsch Schritt für Schritt
+# Privacy Policy – Step by Step (Deutsch Schritt für Schritt)
 
 _Last updated: 14 December 2026_
 
-Deutsch Schritt für Schritt ("the app") is a German-learning app for Android and Windows. This policy explains what data the app uses.
+Step by Step ("the app", formerly Deutsch Schritt für Schritt) is a language-learning app for Android and Windows. This policy explains what data the app uses.
 
 ## The short version
 - No account or sign-up is needed.
