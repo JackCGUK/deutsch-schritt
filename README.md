@@ -1,4 +1,4 @@
-# Step by Step: learn German, French and Spanish
+# Step by Step: learn German, French, Spanish, Portuguese, Mandarin, Italian and Japanese
 
 A language-learning app for beginners (Windows and Android), with real grammar, a built-in voice for every phrase, quests, boss battles and live battles with friends.
 
